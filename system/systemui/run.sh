@@ -1,0 +1,1 @@
+gcc systemui.c -o systemUi && ./systemUi

@@ -1,4 +1,4 @@
-# Softiyan-open-source-project-SOSP
+# Softiyan-Open-Source-Project-SOSP
 
 *ye ek new os hei power user ko dhiyan me rakh ke banaya geya hei*
 
